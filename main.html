@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI-CALCULATOR</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+   <div class="main .output-visible">
+        <h3 class="index-heading">Check Your BMI</h3>
+        <div class="index-container">
+            <!-- input column -->
+            <div class="col input">
+                <!-- gender container -->
+                <div class="gender-container">
+                    <input type="radio" name="gender" value="male" id="male" class="gender-input">
+                    <label for="male" class="gender-card">
+                        <span class="gender-icon male"><i class="fas fa-mars"></i></span>
+                        <span class="text">Male</span>
+                    </label>
+                    <input type="radio" name="gender" value="female" id="female" class="gender-input">
+                    <label for="female" class="gender-card">
+                        <span class="gender-icon female"><i class="fas fa-venus"></i></span>
+                        <span class="text">Female</span>
+                    </label>
+                </div>
+                <!-- height container -->
+                 <h4 class="sub-heading">Height</h4>
+                 <div class="height-container">
+                   <div class="height-picker">
+                       <div class="picker"> 
+                            <input type="number" min="0" max="2" value="1"  id="heightM">
+                            <span>m</span>
+                       </div>
+                       <div class="picker"> 
+                            <input type="number" min="0" max="99" value="60" id="heightCm">
+                            <span>cm</span>
+                       </div>
+                   </div>
+                 </div>
+    
+                 <!-- weight and age container -->
+                  <div class="age-weight-container">
+                    <div class="weight-age-card">
+                        <h4 class="sub-heading">Weight(Kg)</h4>
+                        <input type="number" id="weight" class="weight-age" placeholder="weight">
+                        
+                    </div>
+                    <div class="weight-age-card">
+                        <h4 class="sub-heading">Age</h4>
+                        <input type="number" id="age" class="weight-age" placeholder="age">
+                    </div>
+                  </div>
+    
+                  <!-- button -->
+                   <button onclick="calcBMI()" type="submit">Calculate</button>
+            </div>
+    
+            <div class="col output">
+                <div class="output-content">
+                    <h4 class="index-heading">Your BMI</h4>
+                    <div class="bmi-display">
+                        <span id="bmiValue">--</span>
+                    </div>
+    
+                    <!-- <h4 class="sub-heading">Interpretation</h4> -->
+                    <div class="bmi-interpretation">
+                        <span id="bmiInterpretation">--</span>
+                    </div>
+                </div>
+    
+            </div>
+        </div>
+   </div>
+</body>
+<script src="main.js"></script>
+</html>
